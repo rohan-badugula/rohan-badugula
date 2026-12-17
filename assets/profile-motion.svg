@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" aria-labelledby="title desc">
+  <title id="title">From images and documents to model outputs</title>
+  <desc id="desc">A computer vision frame and a stack of documents connect to a central inference chip. On load, a scan crosses the image and signals travel along the connections.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b30"/>
+      <stop offset=".55" stop-color="#0b1323"/>
+      <stop offset="1" stop-color="#141d31"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#24768a" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#24768a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#94b2d5" opacity=".22"/>
+    </pattern>
+    <clipPath id="panel"><rect width="960" height="286" rx="22"/></clipPath>
+    <clipPath id="viewport"><rect x="106" y="72" width="168" height="114" rx="7"/></clipPath>
+    <style>
+      .label { fill: #c8daef; font: 600 21px system-ui, sans-serif; letter-spacing: 1.4px; text-anchor: middle }
+      .wire { fill: none; stroke: #405773; stroke-width: 1.5 }
+      .trace { fill: none; stroke: url(#signal); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: .13 .87; stroke-dashoffset: .13; opacity: 0 }
+      .scanner { opacity: 0 }
+      .status { fill: #7dd3fc }
+      @media (prefers-reduced-motion: no-preference) {
+        .scanner { animation: scan 2.15s .12s ease-in-out both }
+        .incoming { animation: travel 1.6s 1.05s linear both }
+        .outgoing { animation: travel 1.6s 2.55s linear both }
+        .status { animation: pulse 1.3s 2.2s ease-in-out both }
+      }
+      @keyframes scan {
+        0% { opacity: 0; transform: translateY(0) }
+        15%, 74% { opacity: 1 }
+        100% { opacity: 0; transform: translateY(109px) }
+      }
+      @keyframes travel {
+        0% { opacity: 0; stroke-dashoffset: .13 }
+        12%, 83% { opacity: 1 }
+        100% { opacity: 0; stroke-dashoffset: -1 }
+      }
+      @keyframes pulse {
+        0%, 100% { fill: #7dd3fc }
+        45% { fill: #a5fff1 }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#panel)">
+    <rect width="960" height="286" fill="url(#surface)"/>
+    <rect width="960" height="286" fill="url(#grid)"/>
+    <ellipse cx="480" cy="130" rx="325" ry="215" fill="url(#halo)"/>
+  </g>
+  <rect x="1" y="1" width="958" height="284" rx="21" fill="none" stroke="#446380" stroke-width="2"/>
+
+  <path class="wire" d="M288 111H357L383 129H426 M288 153H357L383 135H426 M534 129H577L603 111H672 M534 135H577L603 153H672"/>
+  <path class="trace incoming" pathLength="1" d="M288 111H357L383 129H426"/>
+  <path class="trace incoming" pathLength="1" d="M288 153H357L383 135H426"/>
+  <path class="trace outgoing" pathLength="1" d="M534 129H577L603 111H672"/>
+  <path class="trace outgoing" pathLength="1" d="M534 135H577L603 153H672"/>
+  <g fill="#7baad0">
+    <circle cx="342" cy="111" r="2.8"/><circle cx="342" cy="153" r="2.8"/>
+    <circle cx="618" cy="111" r="2.8"/><circle cx="618" cy="153" r="2.8"/>
+  </g>
+
+  <rect x="92" y="57" width="196" height="144" rx="15" fill="#101e34" stroke="#587695" stroke-width="1.5"/>
+  <rect x="106" y="72" width="168" height="114" rx="7" fill="#0a1526" stroke="#365572"/>
+  <g clip-path="url(#viewport)">
+    <path d="M106 172l48-52 25 25 32-42 63 68v15H106Z" fill="#1b3c55"/>
+    <path d="M106 172l48-52 25 25 32-42 63 68" fill="none" stroke="#659abd" stroke-width="2"/>
+    <circle cx="147" cy="102" r="7" fill="#93c5fd"/>
+    <rect x="188" y="89" width="50" height="67" rx="4" fill="#49e4cc" fill-opacity=".07" stroke="#70ebd5" stroke-width="2"/>
+    <path class="scanner" d="M106 74h168" stroke="#9bffed" stroke-width="3"/>
+  </g>
+
+  <rect x="426" y="75" width="108" height="108" rx="21" fill="#101d30" stroke="#6ea3bf" stroke-width="2"/>
+  <rect x="443" y="92" width="74" height="74" rx="12" fill="#172e44" stroke="#4d8ca8"/>
+  <path d="m460 132 11-17 16 28 13-23 M460 132l27 11m-16-28 29 5" fill="none" stroke="url(#signal)" stroke-width="2"/>
+  <g class="status">
+    <circle cx="460" cy="132" r="4"/><circle cx="471" cy="115" r="4"/>
+    <circle cx="487" cy="143" r="4"/><circle cx="500" cy="120" r="4"/>
+  </g>
+  <path d="M449 67v8m21-8v8m20-8v8m21-8v8m-62 108v8m21-8v8m20-8v8m21-8v8" stroke="#6589a5" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="672" y="57" width="196" height="144" rx="15" fill="#101e34" stroke="#587695" stroke-width="1.5"/>
+  <rect x="730" y="77" width="85" height="105" rx="8" fill="#152840" stroke="#456581" transform="rotate(9 772 129)"/>
+  <rect x="718" y="77" width="83" height="105" rx="8" fill="#172c43" stroke="#7095b2" stroke-width="1.5"/>
+  <path d="M733 97h33m-33 20h51m-51 34h46m-46 14h27" stroke="#86a7c3" stroke-width="3" stroke-linecap="round"/>
+  <rect x="729" y="124" width="60" height="17" rx="4" fill="#62e5d2" fill-opacity=".17"/>
+  <path d="M733 132h45" stroke="#78e8d7" stroke-width="3" stroke-linecap="round"/>
+
+  <text class="label" x="190" y="243">COMPUTER VISION</text>
+  <text class="label" x="480" y="243">MACHINE LEARNING</text>
+  <text class="label" x="770" y="243">RETRIEVAL</text>
+</svg>
