@@ -2,9 +2,11 @@
 
 **Machine Learning Engineer at Red Meters**
 
-I build machine learning systems and AI applications, with work spanning computer vision, model evaluation, and retrieval-augmented generation. At Cisco AI Lab, I worked on object detection for X-ray baggage screening. I completed my M.S. in Computer Science at the University of Central Florida in 2026.
-
 [LinkedIn](https://www.linkedin.com/in/rohan-badugula) · [Email](mailto:rohanbadugula09@gmail.com)
+
+![Animated illustration of an image scan and document retrieval connected to a machine learning model](assets/profile-motion.svg)
+
+I build machine learning systems and AI applications, with work spanning computer vision, model evaluation, and retrieval-augmented generation. At Cisco AI Lab, I worked on object detection for X-ray baggage screening. I completed my M.S. in Computer Science at the University of Central Florida in 2026.
 
 ## Selected projects
 
